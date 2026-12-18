@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME:teekrayu
+# STUDENT ID:690610757
